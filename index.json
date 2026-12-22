@@ -53,8 +53,8 @@
       "sha256": "7d4bc6fd5442167c61c5e433bdaec1582581626039df043ce7173a13f0f26824",
       "efi": {
         "file": "minios.efi",
-        "size": 4093,
-        "sha256": "b971211515051c86f016ab379c755763cae743edf1957787cc0244e36a1b6826"
+        "size": 3372,
+        "sha256": "5b5ed5bf98851569acebe34fd278301cfe19c562c06bd4a083b6e19e94c9f55b"
       }
     }
   ]
