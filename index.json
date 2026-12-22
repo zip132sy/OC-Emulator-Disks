@@ -1,6 +1,6 @@
 {
   "name": "OC Emulator disk images",
-  "updated": "2026-11-13",
+  "updated": "2026-12-22",
   "disks": [
     {
       "file": "openos-1.7.5.ocd",
@@ -42,6 +42,19 @@
         "file": "fuchas.efi",
         "size": 1245,
         "sha256": "8687944e19278a72361f8e25adefcf4c9d2d1ba1b24d5a77bcfda5a407206b90"
+      }
+    },
+    {
+      "file": "minios.ocf",
+      "label": "MiniOS",
+      "system": "MiniOS",
+      "version": "4KB",
+      "size": 51902,
+      "sha256": "c2fcfe2a2879bcd58b6a8a71bacf02b5b6e64bf8fbc0458a425543c5896eeed7",
+      "efi": {
+        "file": "minios.efi",
+        "size": 4088,
+        "sha256": "98549a148b535340e605fd9956d9f2896cbf1442b78504ec818f3aa397e89c81"
       }
     }
   ]
