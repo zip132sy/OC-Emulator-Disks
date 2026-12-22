@@ -49,12 +49,12 @@
       "label": "MiniOS",
       "system": "MiniOS",
       "version": "4KB",
-      "size": 42056,
-      "sha256": "7d4bc6fd5442167c61c5e433bdaec1582581626039df043ce7173a13f0f26824",
+      "size": 42372,
+      "sha256": "3467085bb581cc1ccc4aacf485d8f595c1807ef3944e85c0def31097837a907e",
       "efi": {
         "file": "minios.efi",
-        "size": 4077,
-        "sha256": "ff67c3d01062b9871b87ae78c0f605f55bc41ebc418d9f788324313fce6a57cb"
+        "size": 4095,
+        "sha256": "2d9684729f1c550536b9ee749bb074fd4cb9593005c213c79a9bd589af29001b"
       }
     }
   ]
